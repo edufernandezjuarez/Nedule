@@ -21,6 +21,7 @@ import Hidden from "./pages/peliculas/Hidden";
 import Watching from "./pages/peliculas/Watching";
 
 import Juegos from "./pages/juegos/index";
+import Planes from "./pages/planes/index";
 import Personal from "./pages/personal/index";
 
 export default function App() {
@@ -64,6 +65,8 @@ export default function App() {
           <Route path="/peliculas/reviews" element={<Reviews />} />
           <Route path="/peliculas/watched" element={<Watched />} />
           <Route path="/peliculas/profile/:userId" element={<Profile />} />
+
+          <Route path="/planes" element={<Planes />} />
         </Route>
 
         <Route path="/juegos/*" element={<Juegos />} />
