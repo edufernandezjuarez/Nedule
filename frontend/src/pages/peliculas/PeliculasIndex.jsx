@@ -10,6 +10,7 @@ const MP = { fontFamily: "'Maven Pro', sans-serif" };
 
 const SECTIONS = [
   { label: "IMDB", path: "/peliculas/listas", enabled: true },
+  { label: "Planes", path: "/planes", enabled: true },
   { label: "Juegos", path: "/juegos", enabled: false },
   { label: "Musica", path: "/musica", enabled: false },
   { label: "Drive", path: "/drive", enabled: false },
