@@ -2,6 +2,7 @@ import { Routes, Route, Navigate } from "react-router-dom";
 import ProtectedRoute from "./components/shared/ProtectedRoute";
 import PersonalRoute from "./components/shared/PersonalRoute";
 import PeliculasLayout from "./components/shared/PeliculasLayout";
+import PlanesLayout from "./components/shared/PlanesLayout";
 
 import Login from "./pages/auth/Login";
 import Profile from "./pages/peliculas/Profile";
@@ -65,7 +66,9 @@ export default function App() {
           <Route path="/peliculas/reviews" element={<Reviews />} />
           <Route path="/peliculas/watched" element={<Watched />} />
           <Route path="/peliculas/profile/:userId" element={<Profile />} />
+        </Route>
 
+        <Route element={<PlanesLayout />}>
           <Route path="/planes" element={<Planes />} />
         </Route>
 
