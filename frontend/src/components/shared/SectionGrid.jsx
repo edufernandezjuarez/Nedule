@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 // Botones de inicio, compartidos por el home de cada sección.
 // Los que tienen enabled: false todavía no tienen página y se ven en gris.
 const SECTIONS = [
-  { label: "IMDB", path: "/peliculas/listas", enabled: true },
+  { label: "IMDB", path: "/peliculas", enabled: true },
   { label: "Planes", path: "/planes", enabled: true },
   { label: "Juegos", path: "/juegos", enabled: false },
   { label: "Musica", path: "/musica", enabled: false },
