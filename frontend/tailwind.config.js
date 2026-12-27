@@ -13,6 +13,14 @@ export default {
           muted: '#8c8c8a',
         },
         accent: '#378add',
+        // Paleta de la sección Planes (frame "colores planes" en Figma)
+        planes: {
+          bg: '#eaeaea',
+          card: '#ffbebe',
+          navbar: '#eb8888',
+          user: '#5497a7',
+          'user-dark': '#50858b',
+        },
       },
     },
   },
