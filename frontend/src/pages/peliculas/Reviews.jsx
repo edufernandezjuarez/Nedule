@@ -2,13 +2,14 @@ import { useState, useEffect } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { useAuth } from "../../hooks/useAuth";
 import { fetchUserReviews, getUserId } from "../../api/index";
+import { apiFetch } from "../../api/client";
 
 const API = "/api";
 
 // Obtiene la imagen del primer episodio de una temporada via TMDB
 async function fetchSeasonThumb(tmdbId, season) {
   try {
-    const res = await fetch(`${API}/tmdb/season-thumb/${tmdbId}/${season}`);
+    const res = await apiFetch(`${API}/tmdb/season-thumb/${tmdbId}/${season}`);
     const data = await res.json();
     return data.thumb ?? null;
   } catch {

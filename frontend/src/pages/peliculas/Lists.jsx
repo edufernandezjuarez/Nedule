@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef, useMemo } from "react";
 import { useAuth } from "../../hooks/useAuth";
 import { fetchLists, fetchMoviesInList, createList, deleteList, removeMovieFromList, getUserId } from "../../api/index";
+import { apiFetch } from "../../api/client";
 import MovieCard from "../../components/shared/MovieCard";
 import AddToListModal from "../../components/shared/AddToListModal";
 
@@ -254,7 +255,7 @@ export default function Lists() {
 
   async function handleRenameList() {
     if (!renameName.trim() || !renameList) return;
-    await fetch(`/api/lists/${renameList.id}`, {
+    await apiFetch(`/api/lists/${renameList.id}`, {
       method: "PATCH",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ name: renameName.trim() }),
