@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useAuth } from "../../hooks/useAuth";
 import { fetchLists, addMovieToList, getUserId } from "../../api/index";
+import { apiFetch } from "../../api/client";
 
 const C = {
   bg: "#151c2e",
@@ -35,7 +36,7 @@ export default function AddToListModal({ movie, onClose }) {
       const checks = await Promise.all(
         all.map(async (list) => {
           try {
-            const res = await fetch(`/api/movies/${list.id}`);
+            const res = await apiFetch(`/api/movies/${list.id}`);
             const movs = await res.json();
             const has = Array.isArray(movs) && movs.some((m) => m.imdb_id === tmdbKey);
             return has ? list.id : null;
